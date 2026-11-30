@@ -1,10 +1,10 @@
 cask "notchthing" do
-  version "2.3.0"
-  sha256 "821cc6724fe7db76d1d13e95b6627ca899802272f3613cca26c9e5278ed74983"
+  version "2.3.1"
+  sha256 "1f33ce08d31134f8e2f4ea578069d6d20940705979a161cdd1f80f32ea159c1f"
 
   url "https://github.com/jamesng-minhkhoi/notchthing/releases/download/v#{version}/NotchThing-#{version}-arm64.dmg"
   name "NotchThing"
-  desc "Open-source, customizable plugin platform for your MacBook notch"
+  desc "Open-source macOS notch workspace & plugin platform"
   homepage "https://notchthing.vercel.app"
 
   depends_on macos: ">= :sonoma"
