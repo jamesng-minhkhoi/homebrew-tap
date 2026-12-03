@@ -1,6 +1,6 @@
 cask "notchthing" do
-  version "2.4.2"
-  sha256 "aeec37590449a2f681cc2c45e1990b574de1d366cf5869abb95ffb50808d62ac"
+  version "2.4.3"
+  sha256 "3ba99ef8e97212c0f63310a5190efaddbb608fb2390b2a07c4014950d8e36542"
 
   url "https://github.com/jamesng-minhkhoi/notchthing/releases/download/v#{version}/NotchThing-#{version}-arm64.dmg"
   name "NotchThing"
